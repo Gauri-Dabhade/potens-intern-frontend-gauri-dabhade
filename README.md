@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Nagar Sahayak — Civic Issue Reporter
 
 A 3-screen, mobile-first, bilingual (English + Hindi) PWA for reporting civic
@@ -118,3 +119,6 @@ genuinely used.)*
 ---
 
 Built for the Potens internship assignment.
+=======
+# potens-intern-frontend-gauri-dabhade
+>>>>>>> 7bc33213d3a54d5b6cdb1ba36036e01b01617d5e
